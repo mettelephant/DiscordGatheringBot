@@ -1,0 +1,17 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU"/>
+        <Platform Name="x64"/>
+        <Platform Name="x86"/>
+    </Configurations>
+    <Folder Name="/app/">
+        <Project Path="app/DiscordGather.AppHost/DiscordGather.AppHost.csproj"/>
+    </Folder>
+    <Folder Name="/src/">
+        <Project Path="src/DiscordGather/DiscordGather.csproj"/>
+    </Folder>
+    <Folder Name="/tests/">
+        <Project Path="tests/DiscordGather.AspireTests/DiscordGather.AspireTests.csproj"/>
+        <Project Path="tests/DiscordGather.UnitTests/DiscordGather.UnitTests.csproj"/>
+    </Folder>
+</Solution>

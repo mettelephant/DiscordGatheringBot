@@ -1,0 +1,9 @@
+<Project>
+    <PropertyGroup>
+        <LangVersion>preview</LangVersion>
+        <TargetFramework>net9.0</TargetFramework>
+        <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory).artifacts/obj/</BaseIntermediateOutputPath>
+        <OutputPath>$(MSBuildThisFileDirectory).artifacts/bin/</OutputPath>
+        <Deterministic>true</Deterministic>
+    </PropertyGroup>
+</Project>
